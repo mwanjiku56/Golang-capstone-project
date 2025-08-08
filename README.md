@@ -21,14 +21,3 @@ This project demonstrates how to:
 
 1. **Install Go**  
    Follow the official instructions: https://go.dev/doc/install
-
-Run the program
-
-bash
-
-go run main.go
-** Example Output**
-bash
-
-Enter your name: Mercy
-Hello, Mercy! Welcome to Go
